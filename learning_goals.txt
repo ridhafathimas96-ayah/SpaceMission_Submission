@@ -1,0 +1,5 @@
+## Learning Goals
+
+1. Understand and apply core backend concepts such as APIs, databases and authentications.
+2. Gain hands on experience with Node.js and express for building scalable web applications.
+3. Learn to design efficient database schemas and optimize the queries for the performance.
